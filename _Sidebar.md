@@ -1,4 +1,7 @@
 # [Endor](https://github.com/hammer-io/hammer/wiki/Endor)
+* Purpose
+* Architecture
+* Roadmap
 
 # [Koma](https://github.com/hammer-io/hammer/wiki/Koma)
 
