@@ -1,1 +1,0 @@
-1. [Architecture](https://github.com/hammer-io/hammer/wiki/Tyr-Architecture)
